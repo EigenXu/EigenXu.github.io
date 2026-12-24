@@ -156,14 +156,15 @@
         </article>
 
         <article class="pub" id="pub-5">
-          <a class="teaser fit" href="assets/solo_main_final.png">
-            <img src="assets/solo_main_final.png" alt="SoLO architecture for single-lookahead latent humanoid trajectory tracking" width="2090" height="1038">
+          <a class="teaser fit" href="assets/solo_race.mp4" data-video data-caption="Race on a 112 m curved course. SoLO, PACER, and PULSE run at commanded speeds from 2 to 5.5 m/s." data-alt="Humanoids racing on a walled curved course, with SoLO in red">
+            <img src="assets/solo_race.jpg" alt="SoLO race on a walled curved course against PACER and PULSE" width="1280" height="720">
           </a>
           <div>
             <h3><span class="pub-no">[5]</span> SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking</h3>
             <p class="authors">Yuhao Chen, <strong>Yifeng Xu</strong></p>
             <p class="tldr"><span>TL;DR</span> A latent humanoid controller whose only command is a single lookahead position, so it learns how to speed up, turn, and recover while tracking a path at a commanded speed.</p>
-            <p class="meta">Under review, <strong>AAAI</strong>, Phase 2</p>
+            <p class="meta">AAAI Conference on Artificial Intelligence, 2027</p>
+            <p class="links"><a href="https://arxiv.org/abs/2612.14127">[paper]</a></p>
           </div>
         </article>
 
@@ -278,7 +279,7 @@
     const lightboxVideo = lightbox.querySelector("video");
     const lightboxCaption = lightbox.querySelector("p");
 
-    document.querySelectorAll(".terrain a").forEach((link) => {
+    document.querySelectorAll(".terrain a, .pub .teaser[data-video]").forEach((link) => {
       link.addEventListener("click", (event) => {
         event.preventDefault();
         const isVideo = link.hasAttribute("data-video");
